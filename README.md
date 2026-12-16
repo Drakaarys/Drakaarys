@@ -1,6 +1,7 @@
 <div align="center">
 <img src="assets/hero.svg" width="100%" alt="Anant Sharma — I build full-stack products and fix the bugs that only show up in production.">
 <p>
+<a href="https://drakaarys.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/link-portfolio.svg"><img src="assets/dark/link-portfolio.svg" alt="Portfolio" height="34"></picture></a>&nbsp;
 <a href="https://github.com/Drakaarys"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/link-github.svg"><img src="assets/dark/link-github.svg" alt="GitHub" height="34"></picture></a>&nbsp;
 <a href="https://www.linkedin.com/in/anant-sharma-70a961322/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/link-linkedin.svg"><img src="assets/dark/link-linkedin.svg" alt="LinkedIn" height="34"></picture></a>&nbsp;
 <a href="https://leetcode.com/u/Drakaryz/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/link-leetcode.svg"><img src="assets/dark/link-leetcode.svg" alt="LeetCode" height="34"></picture></a>&nbsp;

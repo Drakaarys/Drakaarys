@@ -16,6 +16,10 @@ tags          = ["SWE INTERN @ VILLOW AI", "49 PRs MERGED IN LLM4S", "LEETCODE K
 signoff       = "clear skies,"
 
 [[links]]
+label = "Portfolio"
+url   = "https://drakaarys.github.io/"
+
+[[links]]
 label = "GitHub"
 url   = "https://github.com/Drakaarys"
 
