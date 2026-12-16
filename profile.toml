@@ -1,0 +1,154 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  OBSERVATORY PROFILE — the only file you need to edit.
+#  Then run:  python3 scripts/build.py        (regenerates every SVG + README.md)
+# ─────────────────────────────────────────────────────────────────────────────
+
+[identity]
+name          = "Anant Sharma"
+constellation = "ANANT SHARMA"       # drawn in stars across the header (A–Z, 0–9, space)
+handle        = "Drakaarys"
+tagline       = "I build full-stack products and fix the bugs that only show up in production."
+location      = "Gwalior, India"
+coords        = "26°13′N  78°10′E"
+# The crosshair note on the header: first line in gold, then one line each.
+status        = ["NOW", "interning at villow AI", "fixing bugs in llm4s", "open to SWE internships"]
+tags          = ["SWE INTERN @ VILLOW AI", "49 PRs MERGED IN LLM4S", "LEETCODE KNIGHT", "CF SPECIALIST", "ABV-IIITM ’28"]
+signoff       = "clear skies,"
+
+[[links]]
+label = "GitHub"
+url   = "https://github.com/Drakaarys"
+
+[[links]]
+label = "LinkedIn"
+url   = "https://www.linkedin.com/in/anant-sharma-70a961322/"
+
+[[links]]
+label = "LeetCode"
+url   = "https://leetcode.com/u/Drakaryz/"
+
+[[links]]
+label = "Codeforces"
+url   = "https://codeforces.com/profile/Drakaryz"
+
+[[links]]
+label = "Email"
+url   = "mailto:sharmanant06@gmail.com"
+
+# ── I · Field notes ────────────────────────────────────────────────────────
+[about]
+text = """
+Computer Science and Engineering undergrad at **ABV-IIITM Gwalior**, class of 2028.
+Software engineering intern at **villow AI**, open-source contributor to **[llm4s](https://github.com/llm4s/llm4s)**,
+LeetCode **Knight** and Codeforces **Specialist**.
+"""
+
+# Red/green "logbook" of fixes. `pr` links each entry; `repo` is where they landed.
+[logbook_meta]
+repo  = "llm4s/llm4s"
+total = "49 merged PRs in llm4s"
+
+[[logbook]]
+pr     = 4026
+before = "Docker stops responding → stopping a container hangs forever, blocking JVM exit"
+after  = "Those commands now time out after 1 minute"
+
+[[logbook]]
+pr     = 4022
+before = "The longest possible timeout overflowed: some waits ended at once, others crashed"
+after  = "Deadlines are capped and never overflow"
+
+[[logbook]]
+pr     = 3953
+before = "AWS secret keys and Azure account keys weren't masked by redaction"
+after  = "Now they are"
+
+[[logbook]]
+pr     = 3957
+before = "A retrieved document could give the reranker instructions and rig its own score"
+after  = "Documents are fenced and treated as data"
+
+[[logbook]]
+pr     = 3985
+before = "On a Turkish-locale machine, an empty Redis store returned errors"
+after  = "It behaves as empty in any locale"
+
+[[logbook]]
+pr     = 3976
+before = "One stray control character made Azure reject a whole text-to-speech request"
+after  = "It is replaced with a space"
+
+# ── II · Star chart (skills) ───────────────────────────────────────────────
+[[constellations]]
+name  = "Lingua"
+gloss = "languages"
+skills = [["C++", 5], ["Java", 4], ["JavaScript", 4], ["TypeScript", 4], ["Python", 3], ["SQL", 3]]
+
+[[constellations]]
+name  = "Facies"
+gloss = "frontend"
+skills = [["React", 4], ["Redux Toolkit", 4], ["Tailwind CSS", 4], ["Framer Motion", 3]]
+
+[[constellations]]
+name  = "Cella"
+gloss = "backend · data"
+skills = [["Node.js", 4], ["Express", 4], ["REST APIs", 4], ["MongoDB", 4], ["Firebase", 3], ["Redis", 3], ["DynamoDB", 3]]
+
+[[constellations]]
+name  = "Instrumenta"
+gloss = "tools · cloud"
+skills = [["Git", 4], ["Docker", 3], ["AWS", 3], ["Linux", 3]]
+
+[[constellations]]
+name  = "Principia"
+gloss = "fundamentals"
+skills = [["DS & Algorithms", 5], ["OOP", 4], ["DBMS", 3], ["OS", 3]]
+
+# ── III · Catalogue of objects (projects) ──────────────────────────────────
+# The plate links to `repo`; `live` gets a link under the grid.
+[[projects]]
+name        = "InterVue"
+kind        = "AI mock interviews"
+tag         = "LIVE"
+description = "Mock-interview platform that asks questions based on your resume, using LLM APIs."
+metric      = "500+ users · 200+ real interviews"
+tech        = ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB", "Firebase", "Razorpay"]
+repo        = "https://github.com/Drakaarys/Intervieww-AI"
+live        = "https://interviewwai.netlify.app"
+
+[[projects]]
+name        = "Nova"
+kind        = "shopping agent · HackOn with Amazon"
+tag         = "LIVE"
+description = "Turns “breakfast for 2 under Rs 300” or a fridge photo into a budget-checked cart."
+metric      = "40% lower catalog query latency"
+tech        = ["TypeScript", "React", "Express", "AWS Bedrock", "DynamoDB"]
+repo        = "https://github.com/Drakaarys/Nova"
+live        = "https://d2aqm8yvsfct8d.cloudfront.net"
+
+[[projects]]
+name        = "PaperPlanes"
+kind        = "research companion"
+tag         = "TEAM OF 2"
+description = "Reads papers and tracks claims across them. I built the React frontend and the AWS deployment."
+metric      = "45% faster time-to-interactive"
+tech        = ["React", "AWS S3", "AWS Bedrock", "Docker", "CockroachDB"]
+repo        = "https://github.com/Drakaarys/paperplane"
+live        = ""
+
+# ── IV · Orbits (experience) ───────────────────────────────────────────────
+[[experience]]
+role = "Software Engineering Intern"
+org  = "villow AI (remote)"
+when = "Aug 2026 – Present"
+text = "Added Redis caching that cut average task routing time from 1.2s to 350ms."
+
+[[experience]]
+role = "AI Training Contractor (freelance)"
+org  = "Mercor (remote)"
+when = "Oct 2026 – Dec 2026"
+text = "Evaluated LLM responses and wrote prompts and reference answers."
+
+# ── V · The sky this year (contribution constellation) ─────────────────────
+[sky]
+enabled = true
