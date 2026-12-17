@@ -11,8 +11,8 @@ tagline       = "I build full-stack products and fix the bugs that only show up 
 location      = "Gwalior, India"
 coords        = "26°13′N  78°10′E"
 # The crosshair note on the header: first line in gold, then one line each.
-status        = ["NOW", "interning at villow AI", "fixing bugs in llm4s", "open to SWE internships"]
-tags          = ["SWE INTERN @ VILLOW AI", "49 PRs MERGED IN LLM4S", "LEETCODE KNIGHT", "CF SPECIALIST", "ABV-IIITM ’28"]
+status        = ["NOW", "AI training at Mercor", "interning at villow AI", "fix landed in Google ADK"]
+tags          = ["FIX MERGED IN GOOGLE ADK", "59 PRs MERGED", "AI TRAINING @ MERCOR", "SWE INTERN @ VILLOW AI", "LEETCODE KNIGHT", "CF SPECIALIST"]
 signoff       = "clear skies,"
 
 [[links]]
@@ -43,14 +43,34 @@ url   = "mailto:sharmanant06@gmail.com"
 [about]
 text = """
 Computer Science and Engineering undergrad at **ABV-IIITM Gwalior**, class of 2028.
-Software engineering intern at **villow AI**, open-source contributor to **[llm4s](https://github.com/llm4s/llm4s)**,
+AI training contractor at **Mercor**, software engineering intern at **villow AI**,
 LeetCode **Knight** and Codeforces **Specialist**.
+
+> **★ Landed in Google's Agent Development Kit:** on Windows, saving an artifact whose name had a `:` or `|`
+> crashed deep in `mkdir` and came back as a 500. ADK now rejects it up front with an error that names the character.
+> [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [commit on main](https://github.com/google/adk-python/commit/038cbc2)
+
+**59 pull requests merged:** 52 into [llm4s](https://github.com/llm4s/llm4s), 6 into [Kubescape](https://github.com/kubescape/kubescape)
+and 1 into [Google ADK](https://github.com/google/adk-python). 18 more are in review.
 """
 
 # Red/green "logbook" of fixes. `pr` links each entry; `repo` is where they landed.
 [logbook_meta]
 repo  = "llm4s/llm4s"
-total = "49 merged PRs in llm4s"
+total = "more merged PRs"
+url   = "https://github.com/pulls?q=is%3Apr+author%3ADrakaarys+archived%3Afalse+is%3Amerged"
+
+[[logbook]]
+repo   = "google/adk-python"
+pr     = 8696
+before = "On Windows, an artifact named like notes:v2.txt crashed in mkdir and came back as a 500"
+after  = "ADK rejects it up front with an error that names the character"
+
+[[logbook]]
+repo   = "kubescape/kubescape"
+pr     = 6762
+before = "Passwords passed to sshpass -p, ldap* -w and sqlcmd -P showed up in scan reports"
+after  = "They are masked"
 
 [[logbook]]
 pr     = 4026
@@ -71,16 +91,6 @@ after  = "Now they are"
 pr     = 3957
 before = "A retrieved document could give the reranker instructions and rig its own score"
 after  = "Documents are fenced and treated as data"
-
-[[logbook]]
-pr     = 3985
-before = "On a Turkish-locale machine, an empty Redis store returned errors"
-after  = "It behaves as empty in any locale"
-
-[[logbook]]
-pr     = 3976
-before = "One stray control character made Azure reject a whole text-to-speech request"
-after  = "It is replaced with a space"
 
 # ── II · Star chart (skills) ───────────────────────────────────────────────
 [[constellations]]
@@ -142,16 +152,16 @@ live        = ""
 
 # ── IV · Orbits (experience) ───────────────────────────────────────────────
 [[experience]]
-role = "Software Engineering Intern"
-org  = "villow AI (remote)"
-when = "Aug 2026 – Present"
-text = "Added Redis caching that cut average task routing time from 1.2s to 350ms."
-
-[[experience]]
 role = "AI Training Contractor (freelance)"
 org  = "Mercor (remote)"
 when = "Oct 2026 – Dec 2026"
 text = "Evaluated LLM responses and wrote prompts and reference answers."
+
+[[experience]]
+role = "Software Engineering Intern"
+org  = "villow AI (remote)"
+when = "Aug 2026 – Present"
+text = "Added Redis caching that cut average task routing time from 1.2s to 350ms."
 
 # ── V · The sky this year (contribution constellation) ─────────────────────
 [sky]

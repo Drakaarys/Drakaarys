@@ -15,10 +15,25 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-1.svg"><img src="assets/dark/sec-1.svg" alt="I — Field notes" width="100%"></picture>
 
 Computer Science and Engineering undergrad at **ABV-IIITM Gwalior**, class of 2028.
-Software engineering intern at **villow AI**, open-source contributor to **[llm4s](https://github.com/llm4s/llm4s)**,
+AI training contractor at **Mercor**, software engineering intern at **villow AI**,
 LeetCode **Knight** and Codeforces **Specialist**.
 
+> **★ Landed in Google's Agent Development Kit:** on Windows, saving an artifact whose name had a `:` or `|`
+> crashed deep in `mkdir` and came back as a 500. ADK now rejects it up front with an error that names the character.
+> [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [commit on main](https://github.com/google/adk-python/commit/038cbc2)
+
+**59 pull requests merged:** 52 into [llm4s](https://github.com/llm4s/llm4s), 6 into [Kubescape](https://github.com/kubescape/kubescape)
+and 1 into [Google ADK](https://github.com/google/adk-python). 18 more are in review.
+
 ```diff
+# google/adk-python#8696
+- On Windows, an artifact named like notes:v2.txt crashed in mkdir and came back as a 500
++ ADK rejects it up front with an error that names the character
+
+# kubescape/kubescape#6762
+- Passwords passed to sshpass -p, ldap* -w and sqlcmd -P showed up in scan reports
++ They are masked
+
 # llm4s/llm4s#4026
 - Docker stops responding → stopping a container hangs forever, blocking JVM exit
 + Those commands now time out after 1 minute
@@ -34,17 +49,9 @@ LeetCode **Knight** and Codeforces **Specialist**.
 # llm4s/llm4s#3957
 - A retrieved document could give the reranker instructions and rig its own score
 + Documents are fenced and treated as data
-
-# llm4s/llm4s#3985
-- On a Turkish-locale machine, an empty Redis store returned errors
-+ It behaves as empty in any locale
-
-# llm4s/llm4s#3976
-- One stray control character made Azure reject a whole text-to-speech request
-+ It is replaced with a space
 ```
 
-<sub>[#4026](https://github.com/llm4s/llm4s/pull/4026) · [#4022](https://github.com/llm4s/llm4s/pull/4022) · [#3953](https://github.com/llm4s/llm4s/pull/3953) · [#3957](https://github.com/llm4s/llm4s/pull/3957) · [#3985](https://github.com/llm4s/llm4s/pull/3985) · [#3976](https://github.com/llm4s/llm4s/pull/3976) — [49 merged PRs in llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)</sub>
+<sub>[adk-python#8696](https://github.com/google/adk-python/pull/8696) · [kubescape#6762](https://github.com/kubescape/kubescape/pull/6762) · [#4026](https://github.com/llm4s/llm4s/pull/4026) · [#4022](https://github.com/llm4s/llm4s/pull/4022) · [#3953](https://github.com/llm4s/llm4s/pull/3953) · [#3957](https://github.com/llm4s/llm4s/pull/3957) — [more merged PRs](https://github.com/pulls?q=is%3Apr+author%3ADrakaarys+archived%3Afalse+is%3Amerged)</sub>
 
 <br>
 
@@ -68,11 +75,11 @@ LeetCode **Knight** and Codeforces **Specialist**.
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/sec-4.svg"><img src="assets/dark/sec-4.svg" alt="IV — Orbits" width="100%"></picture>
 
 
-<img src="assets/dark/orbit.svg" height="12" alt="">&nbsp; **Software Engineering Intern**, villow AI (remote) &nbsp;<sub><code>Aug 2026 – Present</code></sub>  
-Added Redis caching that cut average task routing time from 1.2s to 350ms.
-
 <img src="assets/dark/orbit.svg" height="12" alt="">&nbsp; **AI Training Contractor (freelance)**, Mercor (remote) &nbsp;<sub><code>Oct 2026 – Dec 2026</code></sub>  
 Evaluated LLM responses and wrote prompts and reference answers.
+
+<img src="assets/dark/orbit.svg" height="12" alt="">&nbsp; **Software Engineering Intern**, villow AI (remote) &nbsp;<sub><code>Aug 2026 – Present</code></sub>  
+Added Redis caching that cut average task routing time from 1.2s to 350ms.
 
 <br>
 

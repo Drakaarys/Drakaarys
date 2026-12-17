@@ -436,12 +436,17 @@ def readme(cfg, sections):
         repo = meta.get("repo", "")
         w("\n```diff\n")
         for k, e in enumerate(cfg["logbook"]):
-            head = f"{repo}#{e['pr']}" if e.get("pr") else e.get("where", "")
+            head = f"{e.get('repo', repo)}#{e['pr']}" if e.get("pr") else e.get("where", "")
             w(("\n" if k else "") + f"# {head}\n- {e['before']}\n+ {e['after']}\n")
         w("```\n")
-        refs = [f"[#{e['pr']}](https://github.com/{repo}/pull/{e['pr']})" for e in cfg["logbook"] if e.get("pr")]
+        def ref(e):
+            r = e.get("repo", repo)
+            label = f"#{e['pr']}" if r == repo else f"{r.split('/')[-1]}#{e['pr']}"
+            return f"[{label}](https://github.com/{r}/pull/{e['pr']})"
+        refs = [ref(e) for e in cfg["logbook"] if e.get("pr")]
         if refs:
-            more = (f" — [{meta['total']}](https://github.com/{repo}/pulls?q=is%3Apr+author%3A{idn['handle']}+is%3Amerged)"
+            url = meta.get("url") or f"https://github.com/{repo}/pulls?q=is%3Apr+author%3A{idn['handle']}+is%3Amerged"
+            more = (f" — [{meta['total']}]({url})"
                     if meta.get("total") else "")
             w("\n<sub>" + " · ".join(refs) + more + "</sub>\n")
 
