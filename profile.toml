@@ -11,8 +11,8 @@ tagline       = "I build full-stack products and fix the bugs that only show up 
 location      = "Gwalior, India"
 coords        = "26°13′N  78°10′E"
 # The crosshair note on the header: first line in gold, then one line each.
-status        = ["NOW", "AI training at Mercor", "interning at villow AI", "fix landed in Google ADK"]
-tags          = ["FIX MERGED IN GOOGLE ADK", "59 PRs MERGED", "AI TRAINING @ MERCOR", "SWE INTERN @ VILLOW AI", "LEETCODE KNIGHT", "CF SPECIALIST"]
+status        = ["NOW", "interning at villow AI", "77 PRs merged upstream", "llm4s · Kubescape · ADK"]
+tags          = ["77 OSS PRs MERGED", "AI TRAINING @ MERCOR", "SWE INTERN @ VILLOW AI", "LEETCODE KNIGHT", "CF SPECIALIST"]
 signoff       = "clear skies,"
 
 [[links]]
@@ -46,12 +46,17 @@ Computer Science and Engineering undergrad at **ABV-IIITM Gwalior**, class of 20
 AI training contractor at **Mercor**, software engineering intern at **villow AI**,
 LeetCode **Knight** and Codeforces **Specialist**.
 
-> **★ Landed in Google's Agent Development Kit:** on Windows, saving an artifact whose name had a `:` or `|`
-> crashed deep in `mkdir` and came back as a 500. ADK now rejects it up front with an error that names the character.
-> [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [commit on main](https://github.com/google/adk-python/commit/038cbc2)
+> **★ Landed in Google's Agent Development Kit:** on Windows, saving an artifact whose name had a `:` or `|`,
+> a trailing dot or a device name like `con.txt` crashed deep in `mkdir` and came back as a 500.
+> ADK now rejects it up front with an error that names the problem.
+> [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [#8732](https://github.com/google/adk-python/pull/8732)
 
-**59 pull requests merged:** 52 into [llm4s](https://github.com/llm4s/llm4s), 6 into [Kubescape](https://github.com/kubescape/kubescape)
-and 1 into [Google ADK](https://github.com/google/adk-python). 18 more are in review.
+**77 pull requests merged:** 62 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
+13 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
+and 2 into [Google ADK](https://github.com/google/adk-python/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged).
+I also reported and diagnosed 3 bugs in the [Vercel AI SDK](https://github.com/vercel/ai) (auth in the Claude Code and Codex harnesses);
+the fixes shipped in [#26390](https://github.com/vercel/ai/pull/26390), [#26394](https://github.com/vercel/ai/pull/26394)
+and [#26402](https://github.com/vercel/ai/pull/26402), crediting my reports.
 """
 
 # Red/green "logbook" of fixes. `pr` links each entry; `repo` is where they landed.
@@ -65,6 +70,12 @@ repo   = "google/adk-python"
 pr     = 8696
 before = "On Windows, an artifact named like notes:v2.txt crashed in mkdir and came back as a 500"
 after  = "ADK rejects it up front with an error that names the character"
+
+[[logbook]]
+repo   = "kubescape/kubescape"
+pr     = 6931
+before = "Kubescape skipped the images, pull secrets and platform of a PodTemplate"
+after  = "It scans them like any other workload"
 
 [[logbook]]
 repo   = "kubescape/kubescape"

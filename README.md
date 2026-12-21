@@ -18,17 +18,26 @@ Computer Science and Engineering undergrad at **ABV-IIITM Gwalior**, class of 20
 AI training contractor at **Mercor**, software engineering intern at **villow AI**,
 LeetCode **Knight** and Codeforces **Specialist**.
 
-> **★ Landed in Google's Agent Development Kit:** on Windows, saving an artifact whose name had a `:` or `|`
-> crashed deep in `mkdir` and came back as a 500. ADK now rejects it up front with an error that names the character.
-> [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [commit on main](https://github.com/google/adk-python/commit/038cbc2)
+> **★ Landed in Google's Agent Development Kit:** on Windows, saving an artifact whose name had a `:` or `|`,
+> a trailing dot or a device name like `con.txt` crashed deep in `mkdir` and came back as a 500.
+> ADK now rejects it up front with an error that names the problem.
+> [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [#8732](https://github.com/google/adk-python/pull/8732)
 
-**59 pull requests merged:** 52 into [llm4s](https://github.com/llm4s/llm4s), 6 into [Kubescape](https://github.com/kubescape/kubescape)
-and 1 into [Google ADK](https://github.com/google/adk-python). 18 more are in review.
+**77 pull requests merged:** 62 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
+13 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
+and 2 into [Google ADK](https://github.com/google/adk-python/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged).
+I also reported and diagnosed 3 bugs in the [Vercel AI SDK](https://github.com/vercel/ai) (auth in the Claude Code and Codex harnesses);
+the fixes shipped in [#26390](https://github.com/vercel/ai/pull/26390), [#26394](https://github.com/vercel/ai/pull/26394)
+and [#26402](https://github.com/vercel/ai/pull/26402), crediting my reports.
 
 ```diff
 # google/adk-python#8696
 - On Windows, an artifact named like notes:v2.txt crashed in mkdir and came back as a 500
 + ADK rejects it up front with an error that names the character
+
+# kubescape/kubescape#6931
+- Kubescape skipped the images, pull secrets and platform of a PodTemplate
++ It scans them like any other workload
 
 # kubescape/kubescape#6762
 - Passwords passed to sshpass -p, ldap* -w and sqlcmd -P showed up in scan reports
@@ -51,7 +60,7 @@ and 1 into [Google ADK](https://github.com/google/adk-python). 18 more are in re
 + Documents are fenced and treated as data
 ```
 
-<sub>[adk-python#8696](https://github.com/google/adk-python/pull/8696) · [kubescape#6762](https://github.com/kubescape/kubescape/pull/6762) · [#4026](https://github.com/llm4s/llm4s/pull/4026) · [#4022](https://github.com/llm4s/llm4s/pull/4022) · [#3953](https://github.com/llm4s/llm4s/pull/3953) · [#3957](https://github.com/llm4s/llm4s/pull/3957) — [more merged PRs](https://github.com/pulls?q=is%3Apr+author%3ADrakaarys+archived%3Afalse+is%3Amerged)</sub>
+<sub>[adk-python#8696](https://github.com/google/adk-python/pull/8696) · [kubescape#6931](https://github.com/kubescape/kubescape/pull/6931) · [kubescape#6762](https://github.com/kubescape/kubescape/pull/6762) · [#4026](https://github.com/llm4s/llm4s/pull/4026) · [#4022](https://github.com/llm4s/llm4s/pull/4022) · [#3953](https://github.com/llm4s/llm4s/pull/3953) · [#3957](https://github.com/llm4s/llm4s/pull/3957) — [more merged PRs](https://github.com/pulls?q=is%3Apr+author%3ADrakaarys+archived%3Afalse+is%3Amerged)</sub>
 
 <br>
 
