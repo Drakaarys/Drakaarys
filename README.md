@@ -23,8 +23,8 @@ LeetCode **Knight** and Codeforces **Specialist**.
 > ADK now rejects it up front with an error that names the problem.
 > [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [#8732](https://github.com/google/adk-python/pull/8732)
 
-**77 pull requests merged:** 62 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
-13 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
+**96 pull requests merged:** 76 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
+18 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
 and 2 into [Google ADK](https://github.com/google/adk-python/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged).
 I also reported and diagnosed 3 bugs in the [Vercel AI SDK](https://github.com/vercel/ai) (auth in the Claude Code and Codex harnesses);
 the fixes shipped in [#26390](https://github.com/vercel/ai/pull/26390), [#26394](https://github.com/vercel/ai/pull/26394)
@@ -35,13 +35,17 @@ and [#26402](https://github.com/vercel/ai/pull/26402), crediting my reports.
 - On Windows, an artifact named like notes:v2.txt crashed in mkdir and came back as a 500
 + ADK rejects it up front with an error that names the character
 
-# kubescape/kubescape#6931
-- Kubescape skipped the images, pull secrets and platform of a PodTemplate
-+ It scans them like any other workload
+# kubescape/kubescape#6796
+- Scan reports included a PodTemplate's env values and secrets
++ They are redacted
 
-# kubescape/kubescape#6762
-- Passwords passed to sshpass -p, ldap* -w and sqlcmd -P showed up in scan reports
-+ They are masked
+# kubescape/kubescape#7150
+- An empty resourceNames entry in an RBAC rule was matched differently from the Kubernetes authorizer
++ The attack-scenario engine matches it exactly as the authorizer does
+
+# kubescape/kubescape#6819
+- A CVE exception didn't apply when grype reported the match under its GHSA ID
++ The exception applies under any of the CVE's IDs
 
 # llm4s/llm4s#4026
 - Docker stops responding → stopping a container hangs forever, blocking JVM exit
@@ -60,7 +64,7 @@ and [#26402](https://github.com/vercel/ai/pull/26402), crediting my reports.
 + Documents are fenced and treated as data
 ```
 
-<sub>[adk-python#8696](https://github.com/google/adk-python/pull/8696) · [kubescape#6931](https://github.com/kubescape/kubescape/pull/6931) · [kubescape#6762](https://github.com/kubescape/kubescape/pull/6762) · [#4026](https://github.com/llm4s/llm4s/pull/4026) · [#4022](https://github.com/llm4s/llm4s/pull/4022) · [#3953](https://github.com/llm4s/llm4s/pull/3953) · [#3957](https://github.com/llm4s/llm4s/pull/3957) — [more merged PRs](https://github.com/pulls?q=is%3Apr+author%3ADrakaarys+archived%3Afalse+is%3Amerged)</sub>
+<sub>[adk-python#8696](https://github.com/google/adk-python/pull/8696) · [kubescape#6796](https://github.com/kubescape/kubescape/pull/6796) · [kubescape#7150](https://github.com/kubescape/kubescape/pull/7150) · [kubescape#6819](https://github.com/kubescape/kubescape/pull/6819) · [#4026](https://github.com/llm4s/llm4s/pull/4026) · [#4022](https://github.com/llm4s/llm4s/pull/4022) · [#3953](https://github.com/llm4s/llm4s/pull/3953) · [#3957](https://github.com/llm4s/llm4s/pull/3957) — [more merged PRs](https://github.com/pulls?q=is%3Apr+author%3ADrakaarys+archived%3Afalse+is%3Amerged)</sub>
 
 <br>
 

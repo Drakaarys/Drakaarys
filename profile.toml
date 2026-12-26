@@ -11,8 +11,8 @@ tagline       = "I build full-stack products and fix the bugs that only show up 
 location      = "Gwalior, India"
 coords        = "26°13′N  78°10′E"
 # The crosshair note on the header: first line in gold, then one line each.
-status        = ["NOW", "interning at villow AI", "77 PRs merged upstream", "llm4s · Kubescape · ADK"]
-tags          = ["77 OSS PRs MERGED", "AI TRAINING @ MERCOR", "SWE INTERN @ VILLOW AI", "LEETCODE KNIGHT", "CF SPECIALIST"]
+status        = ["NOW", "interning at villow AI", "96 PRs merged upstream", "llm4s · Kubescape · ADK"]
+tags          = ["96 OSS PRs MERGED", "AI TRAINING @ MERCOR", "SWE INTERN @ VILLOW AI", "LEETCODE KNIGHT", "CF SPECIALIST"]
 signoff       = "clear skies,"
 
 [[links]]
@@ -51,8 +51,8 @@ LeetCode **Knight** and Codeforces **Specialist**.
 > ADK now rejects it up front with an error that names the problem.
 > [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [#8732](https://github.com/google/adk-python/pull/8732)
 
-**77 pull requests merged:** 62 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
-13 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
+**96 pull requests merged:** 76 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
+18 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
 and 2 into [Google ADK](https://github.com/google/adk-python/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged).
 I also reported and diagnosed 3 bugs in the [Vercel AI SDK](https://github.com/vercel/ai) (auth in the Claude Code and Codex harnesses);
 the fixes shipped in [#26390](https://github.com/vercel/ai/pull/26390), [#26394](https://github.com/vercel/ai/pull/26394)
@@ -73,15 +73,21 @@ after  = "ADK rejects it up front with an error that names the character"
 
 [[logbook]]
 repo   = "kubescape/kubescape"
-pr     = 6931
-before = "Kubescape skipped the images, pull secrets and platform of a PodTemplate"
-after  = "It scans them like any other workload"
+pr     = 6796
+before = "Scan reports included a PodTemplate's env values and secrets"
+after  = "They are redacted"
 
 [[logbook]]
 repo   = "kubescape/kubescape"
-pr     = 6762
-before = "Passwords passed to sshpass -p, ldap* -w and sqlcmd -P showed up in scan reports"
-after  = "They are masked"
+pr     = 7150
+before = "An empty resourceNames entry in an RBAC rule was matched differently from the Kubernetes authorizer"
+after  = "The attack-scenario engine matches it exactly as the authorizer does"
+
+[[logbook]]
+repo   = "kubescape/kubescape"
+pr     = 6819
+before = "A CVE exception didn't apply when grype reported the match under its GHSA ID"
+after  = "The exception applies under any of the CVE's IDs"
 
 [[logbook]]
 pr     = 4026
