@@ -11,8 +11,8 @@ tagline       = "I build full-stack products and fix the bugs that only show up 
 location      = "Gwalior, India"
 coords        = "26°13′N  78°10′E"
 # The crosshair note on the header: first line in gold, then one line each.
-status        = ["NOW", "interning at villow AI", "96 PRs merged upstream", "llm4s · Kubescape · ADK"]
-tags          = ["96 OSS PRs MERGED", "AI TRAINING @ MERCOR", "SWE INTERN @ VILLOW AI", "LEETCODE KNIGHT", "CF SPECIALIST"]
+status        = ["NOW", "open to SWE internships", "96 PRs merged upstream", "llm4s · Kubescape · ADK"]
+tags          = ["96 OSS PRs MERGED", "AI TRAINING @ MERCOR", "EX-SWE INTERN @ VILLOW AI", "LEETCODE KNIGHT", "CF SPECIALIST"]
 signoff       = "clear skies,"
 
 [[links]]
@@ -43,7 +43,7 @@ url   = "mailto:sharmanant06@gmail.com"
 [about]
 text = """
 Computer Science and Engineering undergrad at **ABV-IIITM Gwalior**, class of 2028.
-AI training contractor at **Mercor**, software engineering intern at **villow AI**,
+AI training contractor at **Mercor**, former software engineering intern at **villow AI**,
 LeetCode **Knight** and Codeforces **Specialist**.
 
 > **★ Landed in Google's Agent Development Kit:** on Windows, saving an artifact whose name had a `:` or `|`,
@@ -177,7 +177,7 @@ text = "Evaluated LLM responses and wrote prompts and reference answers."
 [[experience]]
 role = "Software Engineering Intern"
 org  = "villow AI (remote)"
-when = "Aug 2026 – Present"
+when = "Aug 2026 – Dec 2026"
 text = "Added Redis caching that cut average task routing time from 1.2s to 350ms."
 
 # ── V · The sky this year (contribution constellation) ─────────────────────
