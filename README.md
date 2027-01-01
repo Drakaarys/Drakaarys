@@ -23,8 +23,8 @@ LeetCode **Knight** and Codeforces **Specialist**.
 > ADK now rejects it up front with an error that names the problem.
 > [google/adk-python#8696](https://github.com/google/adk-python/pull/8696) · [#8732](https://github.com/google/adk-python/pull/8732)
 
-**96 pull requests merged:** 76 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
-18 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
+**114 pull requests merged:** 86 into [llm4s](https://github.com/llm4s/llm4s/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged),
+26 into [Kubescape](https://github.com/kubescape/kubescape/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged)
 and 2 into [Google ADK](https://github.com/google/adk-python/pulls?q=is%3Apr+author%3ADrakaarys+is%3Amerged).
 I also reported and diagnosed 3 bugs in the [Vercel AI SDK](https://github.com/vercel/ai) (auth in the Claude Code and Codex harnesses);
 the fixes shipped in [#26390](https://github.com/vercel/ai/pull/26390), [#26394](https://github.com/vercel/ai/pull/26394)
